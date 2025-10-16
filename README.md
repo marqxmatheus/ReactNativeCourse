@@ -1,7 +1,7 @@
 📝 Todo App (React Native)
 
 Aplicativo simples de lista de tarefas criado com React Native.
-O objetivo desse projeto foi praticar os conceitos principais da tecnologia — como hooks, componentização, estados e a estrutura básica de um app mobile usando o Expo.
+O objetivo desse projeto foi praticar os conceitos principais da tecnologia, como hooks, componentização, estados e a estrutura básica de um app mobile usando o Expo.
 
 🚀 Tecnologias usadas
 
